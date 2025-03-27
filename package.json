@@ -1,0 +1,12 @@
+{
+  "name": "voice-assistant",
+  "version": "1.0.0",
+  "description": "A voice assistant using OpenRouter API",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="chat-container">
+        <h1>Voice Assistant</h1>
+        <div class="chat-box" id="chatBox"></div>
+        <div class="controls">
+            <button id="startBtn">Start Listening</button>
+            <button id="stopBtn" disabled>Stop Listening</button>
+            <button id="stopSpeechBtn" disabled>Stop Speaking</button>
+        </div>
+        <div class="text-input-container">
+            <input type="text" id="messageInput" placeholder="Type your message...">
+            <button id="sendBtn">Send</button>
+        </div>
+        <p class="status" id="status">Click 'Start Listening' to begin or type your message</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
